@@ -133,5 +133,5 @@ django-student-management/
 
 - 🌐 Portfolio: https://myportfolio-eight-henna-71.vercel.app/
 - 💻 GitHub: https://github.com/balahardik05-cloud
-- 🔗 LinkedIn: https://www.linkedin.com/in/balasubramani-d-a3768a288/
+- 🔗 LinkedIn: https://www.linkedin.com/in/balasubramani-d-fullstack/
 - 📧 Email: balahardik05@gmail.com

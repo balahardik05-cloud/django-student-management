@@ -1,0 +1,20 @@
+{% extends "students/base.html" %}
+{% block title %}Login | Student Management System{% endblock %}
+{% block content %}
+<div class="card login-card">
+    <h1>Login</h1>
+    <p class="muted">Sign in to manage student records.</p>
+    {% if form.errors %}
+        <div class="alert alert-error">Invalid username or password. Please try again.</div>
+    {% endif %}
+    <form method="post">
+        {% csrf_token %}
+        <label for="id_username">Username</label>
+        {{ form.username }}
+        <label for="id_password">Password</label>
+        {{ form.password }}
+        <button type="submit" class="btn btn-primary btn-block">Login</button>
+    </form>
+    <p class="muted small">Demo login is created with <code>python manage.py createsuperuser</code>.</p>
+</div>
+{% endblock %}

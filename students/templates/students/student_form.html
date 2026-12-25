@@ -1,0 +1,26 @@
+{% extends "students/base.html" %}
+{% block title %}{{ title }} | Student Management System{% endblock %}
+{% block content %}
+<h1>{{ title }}</h1>
+<div class="card">
+    <form method="post" novalidate>
+        {% csrf_token %}
+        {% if form.non_field_errors %}
+            <div class="alert alert-error">{{ form.non_field_errors }}</div>
+        {% endif %}
+        <div class="form-grid">
+        {% for field in form %}
+            <div class="form-group {% if field.name == 'address' %}full{% endif %}">
+                <label for="{{ field.id_for_label }}">{{ field.label }}</label>
+                {{ field }}
+                {% if field.errors %}<p class="field-error">{{ field.errors|striptags }}</p>{% endif %}
+            </div>
+        {% endfor %}
+        </div>
+        <div class="form-actions">
+            <button type="submit" class="btn btn-primary">{{ button_text }}</button>
+            <a class="btn btn-outline" href="{% url 'student_list' %}">Cancel</a>
+        </div>
+    </form>
+</div>
+{% endblock %}

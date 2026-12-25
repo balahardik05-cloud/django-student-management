@@ -1,0 +1,4 @@
+Django>=5.0,<6.0
+PyMySQL>=1.1
+# Optional alternative MySQL driver (requires a C compiler and MySQL dev headers):
+# mysqlclient>=2.2
